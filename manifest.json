@@ -1,3 +1,29 @@
 {
-  "publications": []
+  "publications": [
+    {
+      "rfcNumber": 9977,
+      "files": [
+        {
+          "path": "rfc9977.html",
+          "type": "html"
+        },
+        {
+          "path": "rfc9977.notprepped.xml",
+          "type": "notprepped"
+        },
+        {
+          "path": "rfc9977.pdf",
+          "type": "pdf"
+        },
+        {
+          "path": "rfc9977.txt",
+          "type": "txt"
+        },
+        {
+          "path": "rfc9977.xml",
+          "type": "xml"
+        }
+      ]
+    }
+  ]
 }
